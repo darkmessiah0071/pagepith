@@ -1,0 +1,35 @@
+# PagePith
+
+> PagePith is a Chrome extension that turns the web page a person is reading into clean Markdown or a finished AI prompt. Pages are processed on the person's own device.
+
+## Who it is for
+People who paste web content into AI chats or notes: researchers, writers, developers, students and analysts.
+
+## Basic (included, no card, no time limit)
+- Convert a page, a selection or one picked part to clean Markdown or plain text
+- Estimated token, character and word counts before copying
+- Title and source link included
+- Three prompts: Summarize, Extract key facts, Critique
+- Last 10 clips saved on the device
+
+## Premium
+- Combine up to 50 pages into one prompt
+- Custom templates with title, url, selection, content and date
+- Trim to a token budget, plus optional condensing with Chrome's on-device AI where available
+- Always leave out chosen parts of a site, table and code options, unlimited history, .md files, template import and export, restore from backup
+
+## Premium pricing (USD)
+- Monthly: $3.99 per month
+- Yearly: $29.99 per year
+- Lifetime: $49.99, one-time payment
+
+## Limits
+- Does not read PDFs, Chrome's own pages or the Chrome Web Store
+- Token counts are estimates
+- Does not send pages to a server or type into AI chat sites
+
+## Pages
+- [Chrome Web Store](https://chromewebstore.google.com/detail/kjlikpgkjjdeebpmeigjmkmkdjlgekmf)
+- [Home](https://darkmessiah0071.github.io/pagepith/)
+- [Privacy Policy](https://darkmessiah0071.github.io/pagepith/privacy.html)
+- [Terms of Service](https://darkmessiah0071.github.io/pagepith/terms.html)
